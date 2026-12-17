@@ -21,7 +21,7 @@ Pinned to a release tag, one version per product (the repo standards check it):
 "dependencies": { "@valxel/ui": "github:valxel-platform/valxel-ui#v0.1.0" }
 ```
 
-npm builds `dist/` when it installs the tag (`prepare`).
+`dist/` is committed (CI checks it matches `src/` after `npm run build`), so installing by tag runs no scripts.
 
 ## Develop and release
 
